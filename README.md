@@ -4,7 +4,7 @@ A Python rule-based chatbot that answers customer support questions about **Core
 
 ---
 
-## 📁 Files in this Repository
+##  Files in this Repository
 
 | File | Description |
 |------|-------------|
@@ -15,18 +15,18 @@ A Python rule-based chatbot that answers customer support questions about **Core
 
 ---
 
-## ✅ Features
+##  Features
 
-- 📋 **27 FAQ entries** across 15+ CoreTech service categories
-- 🔑 **Keyword matching** — scores answers by how many keywords match
-- 🔍 **Fuzzy matching** — handles typos and rephrased questions
-- 🤖 **Intent detection** — greetings, thanks, and exit handled separately
-- 🔄 **Fallback responses** — rotating replies when no match is found
-- 💬 **Continuous conversation** — chat until you type `bye` or `exit`
+-  **27 FAQ entries** across 15+ CoreTech service categories
+-  **Keyword matching** — scores answers by how many keywords match
+-  **Fuzzy matching** — handles typos and rephrased questions
+-  **Intent detection** — greetings, thanks, and exit handled separately
+-  **Fallback responses** — rotating replies when no match is found
+-  **Continuous conversation** — chat until you type `bye` or `exit`
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ### Option 1 — Google Colab (Recommended for internship)
 1. Open [Google Colab](https://colab.research.google.com)
@@ -42,7 +42,7 @@ Make sure `coretech_faq.csv` is in the same folder.
 
 ---
 
-## 💬 Example Questions to Ask
+##  Example Questions to Ask
 
 - "What cloud services do you offer?"
 - "How much does it cost?"
@@ -53,7 +53,7 @@ Make sure `coretech_faq.csv` is in the same folder.
 
 ---
 
-## 🗂️ FAQ Categories Covered
+##  FAQ Categories Covered
 
 Cloud Services · Pricing · Support · Cybersecurity · Software Development ·
 Refund Policy · Uptime · Data Backup · Domain · Email Hosting · Free Trial ·
@@ -63,7 +63,7 @@ VPS · Dedicated Server · Control Panel · Partnerships · DevOps · Onboarding
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - Python 3.x
 - `csv` — read FAQ dataset
@@ -72,7 +72,7 @@ VPS · Dedicated Server · Control Panel · Partnerships · DevOps · Onboarding
 
 ---
 
-## 👩‍💻 Internship Task
+##  Internship Task
 
 This project was built as part of an internship task to:
 - Create a FAQ dataset with 25+ Q&A pairs
